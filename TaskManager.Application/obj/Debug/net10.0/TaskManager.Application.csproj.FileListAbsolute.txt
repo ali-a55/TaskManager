@@ -1,0 +1,5 @@
+E:\ali\TaskManager\TaskManager.Application\obj\Debug\net10.0\TaskManager.Application.csproj.AssemblyReference.cache
+E:\ali\TaskManager\TaskManager.Application\obj\Debug\net10.0\TaskManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\ali\TaskManager\TaskManager.Application\obj\Debug\net10.0\TaskManager.Application.AssemblyInfoInputs.cache
+E:\ali\TaskManager\TaskManager.Application\obj\Debug\net10.0\TaskManager.Application.AssemblyInfo.cs
+E:\ali\TaskManager\TaskManager.Application\obj\Debug\net10.0\TaskManager.Application.csproj.CoreCompileInputs.cache
